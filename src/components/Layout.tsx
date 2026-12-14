@@ -72,7 +72,7 @@ export default function Layout() {
         <div><h4>Territoires</h4>{depts.filter(d => d.page).map(d => <Link key={d.code} to={`/zones-intervention/${d.slug}`}>{d.name}</Link>)}<Link to="/zones-intervention/yonne-89/sens">Sens</Link><Link to="/zones-intervention/yonne-89/auxerre">Auxerre</Link></div>
         <div><h4>Entreprise</h4><Link to="/a-propos">À propos</Link><Link to="/etude">Demande d'étude</Link><Link to="/ressources/loi-aper-solarisation-parkings">Guide loi APER</Link><Link to="/particuliers">Particuliers</Link><Link to="/plan-du-site">Plan du site</Link></div>
       </div>
-      <div className="ftr-bottom"><span>© 2026 SolarCharge · SIRET {company.siret}</span><span>Mentions légales · Confidentialité · Maquette non indexée</span></div>
+      <div className="ftr-bottom"><span>© 2026 SolarCharge · SIRET {company.siret}</span><span>Mentions légales · Confidentialité · Site réalisé par Polivia · Maquette non indexée</span></div>
     </div></footer>
   </>
 }
